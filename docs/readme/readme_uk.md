@@ -1,19 +1,17 @@
 <p align="center">
-  <img src="../../resources/aionui-banner-1.png" alt="AionUi - Спільна робота з AI-агентами" width="100%">
+  <img src="./resources/aionui-banner-1.png" alt="凡仙 - Cowork with AI Agents" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/iOfficeAI/AionUi?style=flat-square&color=32CD32" alt="Версія">
-  &nbsp;
-  <img src="https://img.shields.io/badge/license-Apache--2.0-32CD32?style=flat-square&logo=apache&logoColor=white" alt="Ліцензія">
-  &nbsp;
-  <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-6C757D?style=flat-square&logo=linux&logoColor=white" alt="Платформа">
+  <strong>本项目基于 <a href="https://github.com/iOfficeAI/AionUi" target="_blank">AionUi</a> 二次开发 · Based on AionUi</strong>
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/15423" target="_blank">
-    <img src="https://trendshift.io/api/badge/repositories/15423" alt="GitHub Trending" height="80">
-  </a>
+  <img src="https://img.shields.io/github/v/release/DaPengRuYi/FanXian?style=flat-square&color=32CD32" alt="Version">
+  &nbsp;
+  <img src="https://img.shields.io/badge/license-Apache--2.0-32CD32?style=flat-square&logo=apache&logoColor=white" alt="License">
+  &nbsp;
+  <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-6C757D?style=flat-square&logo=linux&logoColor=white" alt="Platform">
 </p>
 
 ---
@@ -24,17 +22,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iOfficeAI/AionUi/releases">
+  <a href="https://github.com/DaPengRuYi/FanXian/releases">
     <img src="https://img.shields.io/badge/⬇️%20Завантажити-Останній%20реліз-32CD32?style=for-the-badge&logo=github&logoColor=white" alt="Завантажити останній реліз" height="50">
   </a>
 </p>
 
 <p align="center">
-  <a href="../../readme.md">English</a> | <a href="./readme_ch.md">简体中文</a> | <a href="./readme_tw.md">繁體中文</a> | <a href="./readme_jp.md">日本語</a> | <a href="./readme_ko.md">한국어</a> | <a href="./readme_es.md">Español</a> | <a href="./readme_pt.md">Português</a> | <a href="./readme_tr.md">Türkçe</a> | <a href="./readme_ru.md">Русский</a> | <strong>Українська</strong> | <a href="https://www.aionui.com" target="_blank">Офіційний сайт</a>
-</p>
-
-<p align="center">
-  <strong>💬 Спільнота:</strong> <a href="https://discord.gg/2QAwJn7Egx" target="_blank">Discord (English)</a> | <a href="../../resources/wx-6.png" target="_blank">微信 (中文群)</a> | <a href="https://twitter.com/AionUI" target="_blank">Twitter</a>
+  <a href="../../readme.md">English</a> | <a href="./readme_ch.md">简体中文</a> | <a href="./readme_tw.md">繁體中文</a> | <a href="./readme_jp.md">日本語</a> | <a href="./readme_ko.md">한국어</a> | <a href="./readme_es.md">Español</a> | <a href="./readme_pt.md">Português</a> | <a href="./readme_tr.md">Türkçe</a> | <a href="./readme_ru.md">Русский</a> | <strong>Українська</strong>
 </p>
 
 ---
@@ -43,7 +37,7 @@
 
 <p align="center">
 [✨ Cowork у дії](#-cowork-у-дії) ·
-[🤔 Чому варто обрати AionUi?](#-чому-варто-обрати-aionui-замість-claude-cowork) ·
+[🤔 Чому варто обрати 凡仙?](#-чому-варто-обрати-fanxian-замість-claude-cowork) ·
 [🚀 Швидкий старт](#-швидкий-старт) ·
 [💬 Спільнота](#-спільнота--підтримка)
 
@@ -53,9 +47,9 @@
 
 ## Cowork — AI-агенти, що працюють разом із вами
 
-**AionUi — це більше, ніж просто чат-клієнт.** Це платформа для спільної роботи (Cowork), де AI-агенти працюють пліч-о-пліч із вами на вашому комп'ютері: читають файли, пишуть код, шукають в інтернеті та автоматизують завдання. Ви бачите все, що робить агент, і завжди зберігаєте контроль.
+**凡仙 — це більше, ніж просто чат-клієнт.** Це платформа для спільної роботи (Cowork), де AI-агенти працюють пліч-о-пліч із вами на вашому комп'ютері: читають файли, пишуть код, шукають в інтернеті та автоматизують завдання. Ви бачите все, що робить агент, і завжди зберігаєте контроль.
 
-|                                    | Традиційні AI чат-клієнти | **AionUi (Cowork)**                                                                                                        |
+|                                    | Традиційні AI чат-клієнти | **凡仙 (Cowork)**                                                                                                        |
 | :--------------------------------- | :------------------------ | :------------------------------------------------------------------------------------------------------------------------- |
 | AI може працювати з вашими файлами | Обмежено або ні           | **Так — вбудований агент із повним доступом до файлів**                                                                    |
 | AI може виконувати багато кроків   | Обмежено                  | **Так — автономно за вашим підтвердженням**                                                                                |
@@ -65,14 +59,14 @@
 | Ціна                               | Безкоштовно / Платно      | **Безкоштовно та з відкритим кодом**                                                                                       |
 
 <p align="center">
-  <img src="../../resources/offica-ai BANNER-function.png" alt="AionUi Cowork Platform" width="800">
+  <img src="./resources/offica-ai BANNER-function.png" alt="凡仙 Cowork Platform" width="800">
 </p>
 
 ---
 
 ## Вбудований агент — Встанови та працюй, Нуль налаштувань
 
-AionUi постачається з повноцінним рушієм AI-агентів. На відміну від інструментів, що вимагають окремого встановлення CLI-агентів, **AionUi працює одразу після встановлення**.
+凡仙 постачається з повноцінним рушієм AI-агентів. На відміну від інструментів, що вимагають окремого встановлення CLI-агентів, **凡仙 працює одразу після встановлення**.
 
 - **Не потрібно встановлювати CLI-інструменти** — рушій агента вже вбудований
 - **Жодних складних налаштувань** — увійдіть через Google або додайте будь-який API ключ
@@ -80,7 +74,7 @@ AionUi постачається з повноцінним рушієм AI-аге
 - **Готові до використання асистенти** — 20 вбудованих професійних асистентів (Cowork, PPT Creator, Word Creator, Excel Creator, Morph PPT 3D, Pitch Deck Creator, Dashboard Creator, Academic Paper Writer, Financial Model Creator та інші)
 
 <p align="center">
-  <img src="../../resources/homepage.png" alt="Вбудовані агенти" width="800">
+  <img src="./resources/homepage.png" alt="Вбудовані агенти" width="800">
 </p>
 
 ### **Офісні асистенти — PPT, Word та Excel**
@@ -95,10 +89,10 @@ AionUi постачається з повноцінним рушієм AI-аге
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="../../resources/morph-ppt-balanced.gif" alt="Morph PPT — переходи між слайдами (OfficeCLI)" width="390">
+      <img src="./resources/morph-ppt-balanced.gif" alt="Morph PPT — переходи між слайдами (OfficeCLI)" width="390">
     </td>
     <td align="center" width="50%">
-      <img src="../../resources/readme-demo-assistant-ppt.gif" alt="Асистент PPT — запис екрану" width="390">
+      <img src="./resources/readme-demo-assistant-ppt.gif" alt="Асистент PPT — запис екрану" width="390">
     </td>
   </tr>
 </table>
@@ -111,10 +105,10 @@ AionUi постачається з повноцінним рушієм AI-аге
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="../../resources/readme-demo-generate-academic-paper.gif" alt="Демо генерації наукової статті" width="390">
+      <img src="./resources/readme-demo-generate-academic-paper.gif" alt="Демо генерації наукової статті" width="390">
     </td>
     <td align="center" width="50%">
-      <img src="../../resources/readme-demo-assistant-write-paper.gif" alt="Демо асистента для написання статей" width="390">
+      <img src="./resources/readme-demo-assistant-write-paper.gif" alt="Демо асистента для написання статей" width="390">
     </td>
   </tr>
 </table>
@@ -127,10 +121,10 @@ AionUi постачається з повноцінним рушієм AI-аге
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="../../resources/readme-demo-generate-excel.gif" alt="Демо генерації Excel" width="390">
+      <img src="./resources/readme-demo-generate-excel.gif" alt="Демо генерації Excel" width="390">
     </td>
     <td align="center" width="50%">
-      <img src="../../resources/readme-demo-assistant-excel.gif" alt="Демо асистента Excel" width="390">
+      <img src="./resources/readme-demo-assistant-excel.gif" alt="Демо асистента Excel" width="390">
     </td>
   </tr>
 </table>
@@ -139,12 +133,12 @@ AionUi постачається з повноцінним рушієм AI-аге
 
 ## Мульти-агентний режим — Вже маєте CLI-агентів? Додайте їх
 
-Якщо ви вже використовуєте Claude Code, Codex або Qwen Code, AionUi автоматично виявить їх і дозволить працювати з усіма ними разом із вбудованим агентом.
+Якщо ви вже використовуєте Claude Code, Codex або Qwen Code, 凡仙 автоматично виявить їх і дозволить працювати з усіма ними разом із вбудованим агентом.
 
-**Підтримувані агенти:** Вбудований агент • Claude Code • Codex • Qwen Code • Goose AI • OpenClaw • Augment Code • CodeBuddy • Kimi CLI • OpenCode • Factory Droid • GitHub Copilot • Qoder CLI • Mistral Vibe • Nanobot • Aion CLI (aionrs, Rust-бекенд-сервіс у складі AionUi) • Snow CLI • Kiro • Hermes Agent • Cursor Agent та інші
+**Підтримувані агенти:** Вбудований агент • Claude Code • Codex • Qwen Code • Goose AI • OpenClaw • Augment Code • CodeBuddy • Kimi CLI • OpenCode • Factory Droid • GitHub Copilot • Qoder CLI • Mistral Vibe • Nanobot • 如意 CLI (ruyirs, Rust-бекенд-сервіс у складі 凡仙) • Snow CLI • Kiro • Hermes Agent • Cursor Agent та інші
 
 <p align="center">
-  <img src="../../resources/multi-agent支持openclaw.gif" alt="Мульти-агентний режим" width="800">
+  <img src="./resources/multi-agent支持openclaw.gif" alt="Мульти-агентний режим" width="800">
 </p>
 
 - **Автовизначення** — автоматично розпізнає встановлені CLI-інструменти
@@ -158,11 +152,11 @@ AionUi постачається з повноцінним рушієм AI-аге
 Запускайте кілька AI-агентів як організовану команду: агент **Leader** отримує ваші інструкції, ділить їх на підзадачі і делегує агентам **Teammate** через вбудований Team MCP Server. Teammate-агенти виконують завдання паралельно, обмінюються результатами через асинхронну поштову скриньку та записують у спільну дошку завдань.
 
 <p align="center">
-  <img src="../../resources/AionUi_team.gif" alt="Team Mode overview" width="800">
+  <img src="./resources/AionUi_team.gif" alt="Team Mode overview" width="800">
 </p>
 
-- **Паралельне виконання кількох агентів** — Leader ділить завдання на підзадачі і делегує паралельно працюючим Teammate-агентам; кожен Teammate використовує свою модель через ACP (Agent Communication Protocol, шар координації мульти-агентності AionUi), Gemini або Aionrs
-- **Оркестрація Leader** — Leader призначає, відстежує та агрегує результати; підтримувані бекенди: Claude Code, Codex, Gemini, Snow CLI, Aion CLI
+- **Паралельне виконання кількох агентів** — Leader ділить завдання на підзадачі і делегує паралельно працюючим Teammate-агентам; кожен Teammate використовує свою модель через ACP (Agent Communication Protocol, шар координації мульти-агентності 凡仙), Gemini або 如意 CLI
+- **Оркестрація Leader** — Leader призначає, відстежує та агрегує результати; підтримувані бекенди: Claude Code, Codex, Gemini, Snow CLI, 如意 CLI
 - **Ізольований робочий простір команди** — всі агенти спільно використовують одну папку; кожен має свій діалог підтвердження дозволів із значком на бічній панелі для очікуваних підтверджень
 
 <details>
@@ -171,7 +165,7 @@ AionUi постачається з повноцінним рушієм AI-аге
 <br>
 
 - **Спільний робочий простір** — всі агенти читають/записують одну папку; файлова панель залишається видимою протягом усього процесу
-- **Підтримувані бекенди** — Claude Code, Codex, Gemini, Snow CLI, Aion CLI (aionrs); інші ACP-бекенди з `mcpCapabilities.stdio` підтримуються автоматично
+- **Підтримувані бекенди** — Claude Code, Codex, Gemini, Snow CLI, 如意 CLI (ruyirs); інші ACP-бекенди з `mcpCapabilities.stdio` підтримуються автоматично
 - **Динамічне масштабування** — додавайте або видаляйте Teammate-агентів під час роботи команди; мовчазні агенти автоматично переходять у статус failed із можливістю видалення в один клік
 - **Детальні дозволи** — кожен агент має свій діалог підтвердження дозволів; значок на бічній панелі показує очікувані підтвердження
 - **Обмін файлами** — Leader може передавати вкладення файлів Teammate-агентам
@@ -182,7 +176,7 @@ AionUi постачається з повноцінним рушієм AI-аге
 
 ## Будь-який API ключ, Повна потужність Cowork
 
-Інші додатки дають лише вікно чату. **AionUi дає повноцінного агента для спільної роботи.**
+Інші додатки дають лише вікно чату. **凡仙 дає повноцінного агента для спільної роботи.**
 
 | Ваш API ключ                                | Що ви отримуєте             |
 | :------------------------------------------ | :-------------------------- |
@@ -192,10 +186,10 @@ AionUi постачається з повноцінним рушієм AI-аге
 | Ollama / LM Studio (локально)               | Локальний Cowork агент      |
 | Шлюз NewAPI                                 | Доступ до 20+ моделей       |
 
-Ті ж самі можливості — читання/запис файлів, веб-пошук, генерація зображень — незалежно від того, яка модель використовується. AionUi підтримує **20+ AI-платформ**.
+Ті ж самі можливості — читання/запис файлів, веб-пошук, генерація зображень — незалежно від того, яка модель використовується. 凡仙 підтримує **20+ AI-платформ**.
 
 <p align="center">
-  <img src="../../resources/llm_newapi.png" alt="Підтримка багатьох моделей" width="800">
+  <img src="./resources/llm_newapi.png" alt="Підтримка багатьох моделей" width="800">
 </p>
 
 <details>
@@ -220,11 +214,11 @@ AionUi постачається з повноцінним рушієм AI-аге
 _Система асистентів із 20 вбудованими професіоналами та трирівневою системою навичок. Створюйте та керуйте власними асистентами та навичками._
 
 - **Створюйте власних асистентів** — визначте правила та можливості
-- **Трирівневі навички** — вбудовані навички (поставляються з AionUi), власні навички (ваші особисті) та Extension-навички (від сторонніх розширень); вмикайте/вимикайте для кожної розмови з індикатором навичок
+- **Трирівневі навички** — вбудовані навички (поставляються з 凡仙), власні навички (ваші особисті) та Extension-навички (від сторонніх розширень); вмикайте/вимикайте для кожної розмови з індикатором навичок
 - **Контроль для кожної розмови** — індикатор навичок у заголовку чату показує активні навички поточної розмови
 
 <p align="center">
-  <img src="../../resources/assitants.png" alt="Екосистема асистентів та навичок" width="800">
+  <img src="./resources/assitants.png" alt="Екосистема асистентів та навичок" width="800">
 </p>
 
 <details>
@@ -254,7 +248,7 @@ _Система асистентів із 20 вбудованими профес
 - **🔧 OpenClaw Setup** — Налаштування інтеграції з OpenClaw
 - **📖 Story Roleplay** — Рольові ігри (сумісно з SillyTavern)
 
-**Навички**: навички з трьох джерел — вбудовані (поставляються з AionUi), власні (ваші особисті) та Extension (через Extension SDK). Вбудовані: `pptx`, `docx`, `pdf`, `xlsx`, `mermaid` та інші.
+**Навички**: навички з трьох джерел — вбудовані (поставляються з 凡仙), власні (ваші особисті) та Extension (через Extension SDK). Вбудовані: `pptx`, `docx`, `pdf`, `xlsx`, `mermaid` та інші.
 
 </details>
 
@@ -274,7 +268,7 @@ _Ваш AI-помічник 24/7 — доступ з будь-якого при�
   - **Slack** та інші платформи скоро з'являться
 
 <p align="center">
-  <img src="../../resources/webui-remote.gif" alt="Демо віддаленого доступу WebUI" width="800">
+  <img src="./resources/webui-remote.gif" alt="Демо віддаленого доступу WebUI" width="800">
 </p>
 
 ---
@@ -291,7 +285,7 @@ _Налаштуйте один раз, і AI-агент працюватиме �
 - **Кейси:** збір даних, генерація звітів, впорядкування файлів, нагадування
 
 <p align="center">
-  <img src="../../resources/alart-task.png" alt="Завдання за розкладом" width="800">
+  <img src="./resources/alart-task.png" alt="Завдання за розкладом" width="800">
 </p>
 
 <details>
@@ -315,7 +309,7 @@ _Налаштуйте один раз, і AI-агент працюватиме �
 - **Прив'язка до розмови** — кожне завдання прив'язане до розмови, зберігаючи контекст та історію
 - **Автоматичне виконання** — завдання виконуються автоматично у запланований час, надсилаючи повідомлення до розмови
 - **Просте керування** — створюйте, змінюйте, вмикайте/вимикайте, видаляйте та переглядайте заплановані завдання у будь-який час
-- **Режим без сну** — AionUi автоматично запобігає переходу системи у сплячий режим, поки активні завдання, та визначає пропущені тригери після пробудження
+- **Режим без сну** — 凡仙 автоматично запобігає переходу системи у сплячий режим, поки активні завдання, та визначає пропущені тригери після пробудження
 - **Розширена конфігурація** — кожне завдання може мати власні налаштування моделі, робочого каталогу та інтенсивності міркувань
 
 </details>
@@ -327,7 +321,7 @@ _Налаштуйте один раз, і AI-агент працюватиме �
 _10+ форматів: PDF, Word, Excel, PPT, код, Markdown, зображення, HTML, Diff — дивіться все без перемикання додатків._
 
 <p align="center">
-  <img src="../../resources/preview.gif" alt="Панель попереднього перегляду" width="800">
+  <img src="./resources/preview.gif" alt="Панель попереднього перегляду" width="800">
 </p>
 
 ---
@@ -337,16 +331,16 @@ _10+ форматів: PDF, Word, Excel, PPT, код, Markdown, зображен
 _Пакетне перейменування, автоматичне впорядкування, розумна класифікація та злиття файлів._
 
 <p align="center">
-  <img src="../../resources/aionui sort file 2.gif" alt="Керування файлами" width="800">
+  <img src="./resources/aionui sort file 2.gif" alt="Керування файлами" width="800">
 </p>
 
 ---
 
-## 🤔 Чому варто обрати AionUi замість Claude Cowork?
+## 🤔 Чому варто обрати 凡仙 замість Claude Cowork?
 
-AionUi — це **безкоштовний Multi-AI Agent десктоп**. На відміну від Claude Cowork, який працює лише на macOS і обмежений лише Claude, AionUi — це версія з підтримкою всіх моделей та платформ.
+凡仙 — це **безкоштовний Multi-AI Agent десктоп**. На відміну від Claude Cowork, який працює лише на macOS і обмежений лише Claude, 凡仙 — це версія з підтримкою всіх моделей та платформ.
 
-| Параметр      | Claude Cowork | AionUi                                                        |
+| Параметр      | Claude Cowork | 凡仙                                                        |
 | :------------ | :------------ | :------------------------------------------------------------ |
 | ОС            | Тільки macOS  | macOS / Windows / Linux                                       |
 | Моделі        | Тільки Claude | Gemini, Claude, DeepSeek, OpenAI, Ollama, ...                 |
@@ -361,21 +355,16 @@ AionUi — це **безкоштовний Multi-AI Agent десктоп**. На
 ### Встановлення
 
 <p>
-  <a href="https://github.com/iOfficeAI/AionUi/releases">
+  <a href="https://github.com/DaPengRuYi/FanXian/releases">
     <img src="https://img.shields.io/badge/Завантажити-Останній%20реліз-32CD32?style=for-the-badge&logo=github&logoColor=white" alt="Завантажити останній реліз" height="50">
   </a>
 </p>
 
 Натисніть кнопку вище, щоб перейти на сторінку Releases та завантажити інсталятор для вашої платформи (macOS / Windows / Linux).
 
-```bash
-# Або macOS через Homebrew
-brew install aionui
-```
-
 ### Початок роботи за 3 кроки
 
-1. **Встановіть** AionUi
+1. **Встановіть** 凡仙
 2. **Увійдіть** через Google або додайте API ключ
 3. **Почніть працювати** — вбудований агент уже готовий до дії
 
@@ -384,16 +373,6 @@ brew install aionui
 ## 💬 Спільнота та підтримка
 
 **Ваші ідеї важливі!** Ми цінуємо кожен відгук.
-
-<p align="center">
-  <a href="https://x.com/AionUi" target="_blank">
-    <img src="../../resources/contactus-x.png" alt="Зв'яжіться з нами в X" width="600">
-  </a>
-</p>
-
-- [GitHub Discussions](https://github.com/iOfficeAI/AionUi/discussions) — діліться ідеями
-- [Повідомити про проблему](https://github.com/iOfficeAI/AionUi/issues) — баги та запити функцій
-- [Discord](https://discord.gg/2QAwJn7Egx) — англомовна спільнота
 
 ### Внесок у проект
 
@@ -417,16 +396,6 @@ bun run test       # запустити юніт-тести
 
 ---
 
-## Contributors
+## Ліцензія
 
-<p align="center">
-  <a href="https://github.com/iOfficeAI/AionUi/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=iOfficeAI/AionUi&max=100" alt="Contributors" />
-  </a>
-</p>
-
-<div align="center">
-
-**Якщо вам подобається проект, поставте нам зірочку ⭐**
-
-</div>
+Цей проект ліцензованний на умовах [Apache-2.0](../../LICENSE).
