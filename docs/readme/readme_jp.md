@@ -1,19 +1,17 @@
 <p align="center">
-  <img src="../../resources/aionui-banner-1.png" alt="AionUi - Cowork with AI Agents" width="100%">
+  <img src="./resources/aionui-banner-1.png" alt="凡仙 - Cowork with AI Agents" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/iOfficeAI/AionUi?style=flat-square&color=32CD32" alt="Version">
+  <strong>本项目基于 <a href="https://github.com/iOfficeAI/AionUi" target="_blank">AionUi</a> 二次开发 · Based on AionUi</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/DaPengRuYi/FanXian?style=flat-square&color=32CD32" alt="Version">
   &nbsp;
   <img src="https://img.shields.io/badge/license-Apache--2.0-32CD32?style=flat-square&logo=apache&logoColor=white" alt="License">
   &nbsp;
   <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-6C757D?style=flat-square&logo=linux&logoColor=white" alt="Platform">
-</p>
-
-<p align="center">
-  <a href="https://trendshift.io/repositories/15423" target="_blank">
-    <img src="https://trendshift.io/api/badge/repositories/15423" alt="GitHub Trending" height="80">
-  </a>
 </p>
 
 ---
@@ -24,17 +22,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/iOfficeAI/AionUi/releases">
+  <a href="https://github.com/DaPengRuYi/FanXian/releases">
     <img src="https://img.shields.io/badge/⬇️%20今すぐダウンロード-最新版-32CD32?style=for-the-badge&logo=github&logoColor=white" alt="最新版をダウンロード" height="50">
   </a>
 </p>
 
 <p align="center">
-  <a href="../../readme.md">English</a> | <a href="./readme_ch.md">简体中文</a> | <a href="./readme_tw.md">繁體中文</a> | <strong>日本語</strong> | <a href="./readme_ko.md">한국어</a> | <a href="./readme_es.md">Español</a> | <a href="./readme_pt.md">Português</a> | <a href="./readme_tr.md">Türkçe</a> | <a href="./readme_ru.md">Русский</a> | <a href="./readme_uk.md">Українська</a> | <a href="https://www.aionui.com" target="_blank">公式サイト</a>
-</p>
-
-<p align="center">
-  <strong>💬 コミュニティ：</strong> <a href="https://discord.gg/2QAwJn7Egx" target="_blank">Discord (English)</a> | <a href="../../resources/wx-0413.png" target="_blank">微信 (中文群)</a> | <a href="https://twitter.com/AionUI" target="_blank">Twitter</a>
+  <a href="../../readme.md">English</a> | <a href="./readme_ch.md">简体中文</a> | <a href="./readme_tw.md">繁體中文</a> | <strong>日本語</strong> | <a href="./readme_ko.md">한국어</a> | <a href="./readme_es.md">Español</a> | <a href="./readme_pt.md">Português</a> | <a href="./readme_tr.md">Türkçe</a> | <a href="./readme_ru.md">Русский</a> | <a href="./readme_uk.md">Українська</a> | <a href="https://github.com/DaPengRuYi/FanXian" target="_blank">公式サイト</a>
 </p>
 
 ---
@@ -43,7 +37,7 @@
 
 <p align="center">
 [✨ Cowork の実演](#-cowork-の実演) ·
-[🤔 なぜ AionUi を選ぶのか？](#-なぜ-aionui-を-claude-cowork-より選ぶのか) ·
+[🤔 なぜ 凡仙を選ぶのか？](#-なぜ-凡仙を-claude-cowork-より選ぶのか) ·
 [🚀 クイックスタート](#-クイックスタート) ·
 [💬 コミュニティ](#-コミュニティとサポート)
 
@@ -53,9 +47,9 @@
 
 ## Cowork — AI Agents があなたと共に働く
 
-**AionUi は単なるチャットクライアントではありません。** これは Cowork プラットフォームであり、AI Agent があなたのコンピューター上であなたと共に働きます——ファイルを読み、コードを書き、ウェブを閲覧し、タスクを自動化します。Agent のすべての動作を見ることができ、常にあなたがコントロールしています。
+**凡仙 は単なるチャットクライアントではありません。** これは Cowork プラットフォームであり、AI Agent があなたのコンピューター上であなたと共に働きます——ファイルを読み、コードを書き、ウェブを閲覧し、タスクを自動化します。Agent のすべての動作を見ることができ、常にあなたがコントロールしています。
 
-|                                       | 従来の AI チャットクライアント | **AionUi (Cowork)**                                                                                                        |
+|                                       | 従来の AI チャットクライアント | **凡仙 (Cowork)**                                                                                                        |
 | :------------------------------------ | :----------------------------- | :------------------------------------------------------------------------------------------------------------------------- |
 | AI がファイルを操作できる             | 限定的または不可               | **はい — 内蔵 Agent、完全なファイルアクセス**                                                                              |
 | AI がマルチステップタスクを実行できる | 限定的                         | **はい — 自律実行、あなたの承認が必要**                                                                                    |
@@ -65,19 +59,19 @@
 | 価格                                  | 無料 / 有料                    | **無料かつオープンソース**                                                                                                 |
 
 <p align="center">
-  <img src="../../resources/offica-ai BANNER-function.png" alt="AionUi Cowork Platform" width="800">
+  <img src="../../resources/offica-ai BANNER-function.png" alt="凡仙 Cowork Platform" width="800">
 </p>
 
 ---
 
 ## 内蔵 Agent — インストールしてすぐ使える、ゼロ設定
 
-AionUi には完全な AI Agent エンジンが内蔵されています。CLI Agent を個別にインストールする必要があるツールとは異なり、**AionUi はインストールした瞬間から動作します**。
+凡仙 には完全な AI Agent エンジンが内蔵されています。CLI Agent を個別にインストールする必要があるツールとは異なり、**凡仙 はインストールした瞬間から動作します**。
 
-- **CLI ツールのインストール不要** — Agent エンジンが内蔵されています
+- **CLI ツールのインストール不要** — Agent エンジンが内需されています
 - **複雑な設定不要** — Google でサインインするか、任意の API キーを貼り付けるだけ
 - **完全な Agent 機能** — ファイル読み書き、ウェブ検索、画像生成、MCP ツール
-- **すぐに使えるアシスタント** — 20 個の内蔵プロフェッショナルアシスタント（Cowork、PPT クリエーター、Word クリエーター、Excel クリエーター、Morph PPT 3D、Pitch Deck クリエーター、ダッシュボードクリエーター、学術論文ライター、財務モデルクリエーターなど）がすぐに使えます
+- **すぐに使えるアシスタント** — 20 個の内蔵プロフェッショナルアシスタント（Cowork、PPT FCFFFター、Word FCFFFター、Excel FCFFFター、Morph PPT 3D、Pitch Deck FCFFFター、ダッシュボードFCFFFター、学術論文ライター、財務モデルFCFFFターなど）がすぐに使えます
 
 <p align="center">
   <img src="../../resources/homepage.png" alt="Built-in Agents" width="800">
@@ -85,12 +79,12 @@ AionUi には完全な AI Agent エンジンが内蔵されています。CLI Ag
 
 ### **Morph PPT アニメーションデモ — 一言で滑らかな遷移**
 
-_AionUi には専用の Morph PPT アシスタントが内蔵されています。静的なスライドを作るだけでなく、内容を“語れる”動的プレゼンに変えます。テーマ/アウトライン（または参考スタイル）を入力するだけで、連続感のある Morph プレゼンを生成できます。基盤は [OfficeCLI](https://github.com/iOfficeAI/OfficeCli#) で動作します。_
+_凡仙 には専用の Morph PPT アシスタントが内需されています。静的なスライドを作るだけでなく、内容を"語れる"動的プレゼンに変えます。テーマ/アウトライン（または参考スタイル）を入力するだけで、連続感のある Morph プレゼンを生成できます。_
 
 - **普通の PPT 生成とは違う** — Morph によるストーリー表現とスライド間の連続的な動きに特化
-- **ワークフローを内蔵** — 企画、生成、品質チェック、反復を一体化
+- **ワークフローを内需** — 企画、生成、品質チェック、反復を一体化
 - **スタイル合わせに対応** — 参考画像/参考スタイルで見た目を素早く調整
-- **生成してすぐ確認** — `.ppt` / `.pptx` を AionUi 上でそのままプレビュー
+- **生成してすぐ確認** — `.ppt` / `.pptx` を 凡仙 上でそのままプレビュー
 
 <p align="center">
   <img src="../../resources/morph-ppt-balanced.gif" alt="Morph PPT Demo" width="800">
@@ -100,9 +94,9 @@ _AionUi には専用の Morph PPT アシスタントが内蔵されています�
 
 ## マルチ Agent モード — すでに CLI Agent をお持ちですか？一緒に使えます
 
-すでに Claude Code、Codex、または Qwen Code を使用している場合、AionUi は自動的に検出し、それらすべてと Cowork できます——内蔵 Agent と一緒に。
+すでに Claude Code、Codex、または Qwen Code を使用している場合 凡仙 は自動的に検出し、それらすべてと Cowork できます——内需 Agent と一緒に。
 
-**サポートされている Agent：** 内蔵 Agent（ゼロ設定） • Claude Code • Codex • Qwen Code • Goose AI • OpenClaw • Augment Code • CodeBuddy • Kimi CLI • OpenCode • Factory Droid • GitHub Copilot • Qoder CLI • Mistral Vibe • Nanobot • Aion CLI（aionrs、AionUi に同梱の Rust バックエンドサービス） • Snow CLI • Kiro • Hermes Agent • Cursor Agent など
+**サポートされている Agent：** 内蔵 Agent（ゼロ設定） • Claude Code • Codex • Qwen Code • Goose AI • OpenClaw • Augment Code • CodeBuddy • Kimi CLI • OpenCode • Factory Droid • GitHub Copilot • Qoder CLI • Mistral Vibe • Nanobot • 如意 CLI（ruyirs 凡仙 に同居の Rust バックエンドサービス） • Snow CLI • Kiro • Hermes Agent • Cursor Agent など
 
 <p align="center">
   <img src="../../resources/multi-agent支持openclaw.gif" alt="Multi-Agent Cowork" width="800">
@@ -122,8 +116,8 @@ _AionUi には専用の Morph PPT アシスタントが内蔵されています�
   <img src="../../resources/AionUi_team.gif" alt="Team Mode overview" width="800">
 </p>
 
-- **並列マルチエージェント実行** — Leader がタスクをサブタスクに分解して並行実行する Teammate Agent に委任；各 Teammate は ACP（Agent Communication Protocol、AionUi のマルチエージェント調整層）、Gemini、または Aionrs を通じて独自のモデルを使用
-- **Leader によるオーケストレーション** — Leader が割り当て、追跡、集約；対応バックエンドは Claude Code、Codex、Gemini、Snow CLI、Aion CLI
+- **並列マルチエージェント実行** — Leader がタスクをサブタスクに分解して並行実行する Teammate Agent に委任；各 Teammate は ACP（Agent Communication Protocol 凡仙 のマルチエージェント調整層）、Gemini、または Ruyirs を通じて独自のモデルを使用
+- **Leader によるオーケストレーション** — Leader が割り当て、追跡、集約；対応バックエンドは Claude Code、Codex、Gemini、Snow CLI 如意 CLI
 - **チーム隔離ワークスペース** — すべての Agent が同じフォルダを共有；各エージェントに独自の権限確認ダイアログがあり、サイドバーバッジで承認待ちを表示
 
 <details>
@@ -132,7 +126,7 @@ _AionUi には専用の Morph PPT アシスタントが内蔵されています�
 <br>
 
 - **共有ワークスペース** — すべての Agent が同じフォルダを読み書き；ファイルパネルは常に表示
-- **対応バックエンド** — Claude Code、Codex、Gemini、Snow CLI、Aion CLI（aionrs）；`mcpCapabilities.stdio` を持つ他の ACP バックエンドも自動対応
+- **対応バックエンド** — Claude Code、Codex、Gemini、Snow CLI 如意 CLI（ruyirs）；`mcpCapabilities.stdio` を持つ他の ACP バックエンドも自動対応
 - **動的スケーリング** — チーム実行中に Teammate の追加・削除が可能；応答しない Agent は自動的に失敗状態に昇格しワンクリックで削除
 - **細粒度の権限** — 各 Agent に独自の権限確認ダイアログ；サイドバーバッジで承認待ちを表示
 - **ファイル共有** — Leader が Teammate にファイル添付を渡せる
@@ -143,17 +137,17 @@ _AionUi には専用の Morph PPT アシスタントが内蔵されています�
 
 ## 任意の API キーで、完全な Cowork Agent パワー
 
-他の AI アプリは API キー付きのチャットボックスを提供します。**AionUi は完全な Cowork Agent を提供します。**
+他の AI アプリは API キー付きのチャットボックスを提供します。**凡仙 は完全な Cowork Agent を提供します。**
 
 | あなたの API キー                                | 得られる機能                |
 | :----------------------------------------------- | :-------------------------- |
-| Gemini API キー（または Google ログイン — 無料） | Gemini 駆動の Cowork Agent  |
+| Gemini API キー（または Google ログイン — 免费） | Gemini 駆動の Cowork Agent  |
 | OpenAI API キー                                  | GPT 駆動の Cowork Agent     |
 | Anthropic API キー                               | Claude 駆動の Cowork Agent  |
 | Ollama / LM Studio（ローカル）                   | ローカルモデル Cowork Agent |
 | NewAPI ゲートウェイ                              | 20+ モデルへの統一アクセス  |
 
-どのモデルで動かしても、Agent の機能は同じ——ファイル読み書き、ウェブ検索、画像生成、ツール使用。AionUi はクラウドサービスとローカルデプロイメントを含む **20+ の AI プラットフォーム**をサポートしています。
+どのモデルで動かしても、Agent の機能は同じ——ファイル読み書き、ウェブ検索、画像生成、ツール使用。凡仙 はクラウドサービスとローカルデプロイメントを含む **20+ の AI プラットフォーム**をサポートしています。
 
 <p align="center">
   <img src="../../resources/llm_newapi.png" alt="Multi-Model Support" width="800">
@@ -172,7 +166,7 @@ _AionUi には専用の Morph PPT アシスタントが内蔵されています�
 - **国際プラットフォーム** — DeepSeek、MiniMax、OpenRouter、SiliconFlow、xAI、Ark (Volcengine)、Poe
 - **ローカルモデル** — Ollama、LM Studio（ローカル API エンドポイントを使用したカスタムプラットフォーム経由）
 
-AionUi は [NewAPI](https://github.com/QuantumNous/new-api) ゲートウェイサービスもサポートしています——様々な LLM を集約・配布する統一 AI モデルハブです。同じインターフェースで異なるモデルを柔軟に切り替えて、様々なタスク要件に対応できます。
+凡仙 は [NewAPI](https://github.com/QuantumNous/new-api) ゲートウェイサービスもサポートしています——様々な LLM を集約・配布する統一 AI モデルハブです。同じインターフェースで異なるモデルを柔軟に切り替えて、様々なタスク要件に対応できます。
 
 </details>
 
@@ -183,7 +177,7 @@ AionUi は [NewAPI](https://github.com/QuantumNous/new-api) ゲートウェイ�
 _20 個の内蔵プロフェッショナルアシスタントと三層スキルシステムを備えた拡張可能なアシスタントシステム。独自のアシスタントとスキルを作成・管理できます。_
 
 - **カスタムアシスタントの作成** — カスタムルールと機能を持つ独自のアシスタントを定義
-- **三層スキル** — 内蔵スキル（AionUi に同梱）、カスタムスキル（ユーザー定義）、Extension スキル（サードパーティ Extension から提供）；スキルインジケーターで会話ごとに有効化/無効化
+- **三層スキル** — 内蔵スキル（凡仙 に同居）、カスタムスキル（ユーザー定義）、Extension スキル（サードパーティ Extension から提供）；スキルインジケーターで会話ごとに有効化/無効化
 - **会話レベルの制御** — チャットヘッダーのスキルインジケーターが現在の会話のアクティブスキルを表示；スキルの検索と除外が可能
 
 <p align="center">
@@ -195,7 +189,7 @@ _20 個の内蔵プロフェッショナルアシスタントと三層スキル�
 
 <br>
 
-AionUi には、事前定義された機能を持つ **20 個のプロフェッショナルアシスタント**が含まれており、カスタムスキルで拡張可能です：
+凡仙 には、事前定義された機能を持つ **20 個のプロフェッショナルアシスタント**が含まれており、カスタムスキルで拡張可能です：
 
 - **🤝 Cowork** — 自律タスク実行（ファイル操作、ドキュメント処理、ワークフロー計画）
 - **📊 PPT Creator / Morph PPT / Morph PPT 3D** — Morph トランジションで PPTX プレゼンテーションを生成・アニメーション
@@ -217,7 +211,7 @@ AionUi には、事前定義された機能を持つ **20 個のプロフェッ�
 - **🔧 OpenClaw セットアップ** — OpenClaw 統合のセットアップと設定アシスタント
 - **📖 ストーリーロールプレイ** — キャラクターカードと世界情報を備えた没入型ストーリーロールプレイ（SillyTavern 互換）
 
-**カスタムスキル**：`skills/` ディレクトリにスキルを作成し、アシスタントのスキルを有効化/無効化して AI 機能を拡張します。スキルは三つのソースから提供されます：内蔵（AionUi に同梱）、カスタム（ユーザー定義）、Extension（Extension SDK 経由で提供）。内蔵スキルには `pptx`、`docx`、`pdf`、`xlsx`、`mermaid` などが含まれます。
+**カスタムスキル**：`skills/` ディレクトリにスキルを作成し、アシスタントのスキルを有効化/無効化して AI 機能を拡張します。スキルは三つのソースから提供されます：内需（凡仙 に同居）、カスタム（ユーザー定義）、Extension（Extension SDK 経由で提供）。内需スキルには `pptx`、`docx`、`pdf`、`xlsx`、`mermaid` などが含まれます。
 
 > 💡 各アシスタントは markdown ファイルで定義されます。`assistant/` ディレクトリで例を確認してください。
 
@@ -227,7 +221,7 @@ AionUi には、事前定義された機能を持つ **20 個のプロフェッ�
 
 ## どこからでも Cowork
 
-_あなたの 24/7 AI アシスタント — あらゆるデバイス、どこからでも AionUi にアクセス。_
+_あなたの 24/7 AI アシスタント — あらゆるデバイス、どこからでも 凡仙 にアクセス。_
 
 - **WebUI モード** — スマホ、タブレット、または任意のコンピューターからブラウザ経由でアクセス。LAN、クロスネットワーク、サーバーデプロイメントをサポート。QR コードまたはパスワードログイン。
 
@@ -239,7 +233,7 @@ _あなたの 24/7 AI アシスタント — あらゆるデバイス、どこ�
   - **WeCom（企業微信）** — チームコラボレーション用エンタープライズ WeChat ボット
   - **Slack** など、さらに多くのプラットフォームが近日公開
 
-> **設定：** AionUi 設定 → WebUI 設定 → Channel、Bot Token を設定します。
+> **設定：** 凡仙 設定 → WebUI 設定 → Channel、Bot Token を設定します。
 
 <p align="center">
   <img src="../../resources/webui-remote.gif" alt="WebUI remote access demo" width="800">
@@ -247,11 +241,11 @@ _あなたの 24/7 AI アシスタント — あらゆるデバイス、どこ�
 
 <p align="center"><em>リモートでエージェントを監視・操作 — Claude、Gemini、Codex。ブラウザやスマホから、Claude Code remote のように使えます。</em></p>
 
-> [リモートインターネットアクセスのチュートリアル](https://github.com/iOfficeAI/AionUi/wiki/Remote-Internet-Access-Guide-Chinese)
+> [リモートインターネットアクセスのチュートリアル](https://github.com/DaPengRuYi/FanXian/wiki/Remote-Internet-Access-Guide-Chinese)
 
 ## ✨ Cowork の実演
 
-### **スケジュールタスク — 自動運転で Cowork**
+### **スケジュールタスク — 、自動運転で Cowork**
 
 _一度設定すれば、AI Agent がスケジュールに従って自動実行——真の 24/7 無人運転。_
 
@@ -285,7 +279,7 @@ _一度設定すれば、AI Agent がスケジュールに従って自動実行�
 - **会話にバインド** — 各スケジュールタスクは会話にバインドされ、コンテキストと履歴を維持
 - **自動実行** — タスクはスケジュールされた時刻に自動実行され、会話にメッセージを送信
 - **簡単な管理** — いつでもスケジュールタスクを作成、変更、有効化/無効化、削除、表示
-- **スリープ防止** — タスク実行中に AionUi がシステムのスリープを自動防止し、復帰後のトリガー漏れを検出
+- **スリープ防止** — 凡仙 がタスク実行中にシステムのスリープを自動防止し、復帰後のトリガー漏れを検出
 - **高度な設定** — 各タスクに独自のモデル、ワークスペースディレクトリ、推論努力設定が可能
 
 **実世界の例：**
@@ -406,7 +400,7 @@ _Gemini 駆動のインテリジェントな画像生成、編集、認識_
 
 </details>
 
-> [画像生成モデル設定ガイド](https://github.com/iOfficeAI/AionUi/wiki/AionUi-Image-Generation-Tool-Model-Configuration-Guide)
+> [画像生成モデル設定ガイド](https://github.com/DaPengRuYi/FanXian/wiki/AionUi-Image-Generation-Tool-Model-Configuration-Guide)
 
 ---
 
@@ -463,29 +457,29 @@ _複数の会話を開き、タスクが混ざらない、独立したメモリ�
 
 ---
 
-## 🤔 なぜ AionUi を Claude Cowork より選ぶのか？
+## 🤔 なぜ 凡仙 を Claude Cowork より選ぶのか？
 
 <details>
 <summary><strong>詳細な比較を見るにはクリック</strong></summary>
 
 <br>
 
-AionUi は**無料でオープンソースの Multi-AI Agent デスクトップ**です。macOS でのみ動作し Claude にロックされている Claude Cowork と比較して、AionUi は全モデル、クロスプラットフォームの強化版です。
+凡仙 は**無料でオープンソースの Multi-AI Agent デスクトップ**です。macOS でのみ動作し Claude にロックされている Claude Cowork と比較して 凡仙 は全モデル、クロスプラットフォームの強化版です。
 
-| 次元             | Claude Cowork    | AionUi                                                |
-| :--------------- | :--------------- | :---------------------------------------------------- |
+| 次元             | Claude Cowork    | 凡仙                                               |
+| :--------------- | :--------------- | :------------------------------------------------ |
 | OS               | macOS のみ       | macOS / Windows / Linux                               |
 | モデルサポート   | Claude のみ      | Gemini、Claude、DeepSeek、OpenAI、Ollama、...         |
 | インタラクション | デスクトップ GUI | デスクトップ GUI + WebUI + Telegram / Lark / DingTalk |
 | 自動化           | 手動のみ         | Cron スケジュールタスク — 24/7 無人運転               |
 | コスト           | $100/月          | 無料かつオープンソース                                |
 
-深い AI オフィスシナリオサポート：
+深い AI オ피스シナリオサポート：
 
 - **ファイル管理**：ローカルフォルダをインテリジェントに整理し、ワンクリックでバッチリネーム。
 - **データ処理**：Excel レポートを深く分析し、自動的に美化。
 - **ドキュメント生成**：PPT、Word、Markdown ドキュメントを自動的に作成およびフォーマット。
-- **即座のプレビュー**：内蔵 10+ フォーマットプレビューパネル、AI コラボレーション結果が即座に表示可能。
+- **即座のプレビュー**：内需 10+ フォーマットプレビューパネル、AI コラボレーション結果が即座に表示可能。
 
 </details>
 
@@ -495,48 +489,23 @@ AionUi は**無料でオープンソースの Multi-AI Agent デスクトップ*
 
 <details>
 <summary><strong>Q: 最初に Gemini CLI や Claude Code をインストールする必要がありますか？</strong></summary>
-A: <strong>いいえ。</strong> AionUi にはインストール後すぐに動作する内蔵 AI Agent があります。Google でサインインするか、任意の API キーを入力するだけです。Claude Code や Gemini CLI などの CLI ツールもインストールしている場合、AionUi は自動的に検出して統合し、さらに多くの機能を提供します。
+A: <strong>いいえ。</strong> 凡仙 にはインストール後すぐに動作する内需 AI Agent があります。Google でサインインするか、任意の API キーを入力するだけです。Claude Code や Gemini CLI などの CLI ツールもインストールしている場合 凡仙 は自動的に検出して統合し、さらに多くの機能を提供します。
 </details>
 
 <details>
-<summary><strong>Q: AionUi で何ができますか？</strong></summary>
-A: AionUi はあなたの<strong>プライベート Cowork ワークスペース</strong>です。内蔵 Agent はフォルダをバッチ整理し、Excel データを処理し、ドキュメントを生成し、ウェブを検索し、画像を生成できます。マルチ Agent モードでは、同じインターフェースを通じて Claude Code、Codex、その他の強力な CLI Agent も活用できます。
+<summary><strong>Q: 凡仙 で何ができますか？</strong></summary>
+A: 凡仙 はあなたの<strong>プライベート Cowork ワークスペース</strong>です。内需 Agent はフォルダをバッチ整理し、Excel データを処理し、ドキュメントを生成し、ウェブを検索し、画像を生成できます。マルチ Agent モードでは、同じインターフェースを通じて Claude Code、Codex 、その他の強力な CLI Agent も活用できます。
 </details>
 
 <details>
-<summary><strong>Q: 無料ですか？</strong></summary>
-A: AionUi は完全に無料でオープンソースです。Google でサインインして Gemini を無料で使用するか、お好みのプロバイダーの API キーを使用できます。
+<summary><strong>Q: 免费ですか？</strong></summary>
+A: 凡仙 は完全に無料でオープンソースです。Google でサインインして Gemini を無料で使用するか、お好みのプロバイダーの API キーを使用できます。
 </details>
 
 <details>
 <summary><strong>Q: データは安全ですか？</strong></summary>
 A: すべてのデータはローカルの SQLite データベースに保存されます。サーバーにアップロードされることはありません。
 </details>
-
----
-
-## AionUi の使用例を見る
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=yUU5E-U5B3M" target="_blank">
-    <img src="https://img.youtube.com/vi/yUU5E-U5B3M/maxresdefault.jpg" alt="WorldofAI Review" width="400">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.youtube.com/watch?v=enQnkKfth10" target="_blank">
-    <img src="https://img.youtube.com/vi/enQnkKfth10/maxresdefault.jpg" alt="Julian Goldie SEO Review" width="400">
-  </a>
-</p>
-<p align="center">
-  <em>WorldofAI (20 万登録者)</em> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <em>Julian Goldie SEO (31.8 万登録者)</em>
-</p>
-
-### コミュニティ記事
-
-- [オープンソース無料 Cowork、全モデル統合 + 自律ファイル操作](https://mp.weixin.qq.com/s/F3f-CCsVPaK3lK00jXhOOg) — オープンソース AI プロジェクトの実現
-- [普通の人々が APP のように Claude Code を使用できるようにする](https://mp.weixin.qq.com/s/TsMojSbkUUFvsd-HQCazZg) — 怠惰な猫は魚を愛する
-- [5500 Stars：オープンソースが Anthropic の AI ツールの堀をどのように破るか](https://mp.weixin.qq.com/s/saEk49cYV6MqBgw19Lw6Gw) — AI シリコンモーメント
-
-> **AionUi について動画を作成しましたか？** [X でお知らせください](https://x.com/AionUi)、ここで紹介します！
 
 ---
 
@@ -553,23 +522,18 @@ A: すべてのデータはローカルの SQLite データベースに保存さ
 ### インストール
 
 <p>
-  <a href="https://github.com/iOfficeAI/AionUi/releases">
+  <a href="https://github.com/DaPengRuYi/FanXian/releases">
     <img src="https://img.shields.io/badge/ダウンロード-最新版-32CD32?style=for-the-badge&logo=github&logoColor=white" alt="最新版をダウンロード" height="50">
   </a>
 </p>
 
 上のボタンをクリックして Releases ページに移動し、お使いのプラットフォーム（macOS / Windows / Linux）のインストーラーをダウンロードしてください。
 
-```bash
-# Alternatively, macOS via Homebrew
-brew install aionui
-```
-
 ### 3 ステップで始める
 
-1. **インストール** AionUi
+1. **インストール** 凡仙
 2. **サインイン** Google アカウントで、または任意の API キーを入力
-3. **Cowork を開始** — 内蔵 AI Agent が準備完了
+3. **Cowork を開始** — 内需 AI Agent が準備完了
 
 ### 📖 詳細ガイド
 
@@ -580,23 +544,23 @@ brew install aionui
 
 **🚀 クイックスタート**
 
-- [📖 完全インストールガイド](https://github.com/iOfficeAI/AionUi/wiki/Getting-Started) — ダウンロードから設定までの詳細な手順
-- [⚙️ LLM 設定ガイド](https://github.com/iOfficeAI/AionUi/wiki/LLM-Configuration) — マルチプラットフォーム AI モデル設定
-- [🤖 マルチ Agent モード設定](https://github.com/iOfficeAI/AionUi/wiki/ACP-Setup) — ターミナル AI Agent を統合
-- [🔌 MCP ツール設定](https://github.com/iOfficeAI/AionUi/wiki/MCP-Configuration-Guide) — Model Context Protocol サーバー設定
-- [🌐 WebUI 設定ガイド](https://github.com/iOfficeAI/AionUi/wiki/WebUI-Configuration-Guide) — 完全な WebUI セットアップと設定チュートリアル
+- [📖 完全インストールガイド](https://github.com/DaPengRuYi/FanXian/wiki/Getting-Started) — ダウンロードから設定までの詳細な手順
+- [⚙️ LLM 設定ガイド](https://github.com/DaPengRuYi/FanXian/wiki/LLM-Configuration) — マルチプラットフォーム AI モデル設定
+- [🤖 マルチ Agent モード設定](https://github.com/DaPengRuYi/FanXian/wiki/ACP-Setup) — ターミナル AI Agent を統合
+- [🔌 MCP ツール設定](https://github.com/DaPengRuYi/FanXian/wiki/MCP-Configuration-Guide) — Model Context Protocol サーバー設定
+- [🌐 WebUI 設定ガイド](https://github.com/DaPengRuYi/FanXian/wiki/WebUI-Configuration-Guide) — 完全な WebUI セットアップと設定チュートリアル
 
 **🎯 使用例**
 
-- [📁 ファイル管理](https://github.com/iOfficeAI/AionUi/wiki/file-management) — スマートファイル整理
-- [📊 Excel 処理](https://github.com/iOfficeAI/AionUi/wiki/excel-processing) — AI 駆動のデータ処理
-- [🎨 画像生成](https://github.com/iOfficeAI/AionUi/wiki/AionUi-Image-Generation-Tool-Model-Configuration-Guide) — AI 画像作成
-- [📚 その他の使用例](https://github.com/iOfficeAI/AionUi/wiki/Use-Cases-Overview)
+- [📁 ファイル管理](https://github.com/DaPengRuYi/FanXian/wiki/file-management) — スマートファイル整理
+- [📊 Excel 処理](https://github.com/DaPengRuYi/FanXian/wiki/excel-processing) — AI 駆動のデータ処理
+- [🎨 画像生成](https://github.com/DaPengRuYi/FanXian/wiki/AionUi-Image-Generation-Tool-Model-Configuration-Guide) — AI 画像作成
+- [📚 その他の使用例](https://github.com/DaPengRuYi/FanXian/wiki/Use-Cases-Overview)
 
 **❓ サポートとヘルプ**
 
-- [❓ FAQ](https://github.com/iOfficeAI/AionUi/wiki/FAQ) — 質問とトラブルシューティング
-- [🔧 設定と使用チュートリアル](https://github.com/iOfficeAI/AionUi/wiki/Configuration-Guides) — 完全な設定ドキュメント
+- [❓ FAQ](https://github.com/DaPengRuYi/FanXian/wiki/FAQ) — 質問とトラブルシューティング
+- [🔧 設定と使用チュートリアル](https://github.com/DaPengRuYi/FanXian/wiki/Configuration-Guides) — 完全な設定ドキュメント
 
 </details>
 
@@ -606,21 +570,13 @@ brew install aionui
 
 **あなたのアイデアが重要です！** すべての提案とフィードバックを大切にしています。
 
-<p align="center">
-  <a href="https://x.com/AionUi" target="_blank">
-    <img src="../../resources/contactus-x.png" alt="Contact Us on X" width="600">
-  </a>
-</p>
-
-- [GitHub Discussions](https://github.com/iOfficeAI/AionUi/discussions) — アイデアを共有し、ヒントを交換
-- [問題を報告](https://github.com/iOfficeAI/AionUi/issues) — バグと機能リクエスト
-- [リリース更新](https://github.com/iOfficeAI/AionUi/releases) — 最新版を取得
-- [Discord コミュニティ](https://discord.gg/2QAwJn7Egx) — 英語コミュニティ
-- [WeChat グループ](../../resources/wx-0413.png) — 中国語コミュニティ
+- [GitHub Discussions](https://github.com/DaPengRuYi/FanXian/discussions) — アイデアを共有し、ヒントを交換
+- [問題を報告](https://github.com/DaPengRuYi/FanXian/issues) — バグと機能リクエスト
+- [リリース更新](https://github.com/DaPengRuYi/FanXian/releases) — 最新版を取得
 
 ### 貢献
 
-PR を開く前に [CONTRIBUTING.md](../../CONTRIBUTING.md) をお読みください。
+PR を開く前に [CONTRIBUTING.md](../../CONTRIBUTING.md) をお楽しみください。
 
 1. このプロジェクトを Fork
 2. 機能ブランチを作成 (`git checkout -b feature/AmazingFeature`)
@@ -644,28 +600,10 @@ bun run test       # ユニットテストを実行
 
 このプロジェクトは [Apache-2.0](../../LICENSE) ライセンスの下でライセンスされています。
 
----
-
-## 貢献者
-
-<p align="center">
-  <a href="https://github.com/iOfficeAI/AionUi/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=iOfficeAI/AionUi&max=100" alt="Contributors" />
-  </a>
-</p>
-
-## Star 履歴
-
-<p align="center">
-  <a href="https://www.star-history.com/#iOfficeAI/aionui&Date" target="_blank">
-    <img src="https://api.star-history.com/svg?repos=iOfficeAI/aionui&type=Date" alt="Star History" width="600">
-  </a>
-</p>
-
 <div align="center">
 
 **気に入ったら、スターをお願いします**
 
-[バグを報告](https://github.com/iOfficeAI/AionUi/issues) · [機能をリクエスト](https://github.com/iOfficeAI/AionUi/issues)
+[バグを報告](https://github.com/DaPengRuYi/FanXian/issues) · [機能をリクエスト](https://github.com/DaPengRuYi/FanXian/issues)
 
 </div>
