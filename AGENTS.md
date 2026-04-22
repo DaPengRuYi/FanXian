@@ -98,7 +98,7 @@ Common Oxfmt rules (Prettier-compatible, avoid a fix pass):
 
 ## Git Conventions
 
-Commit format: `<type>(<scope>): <subject>` in English. Types: feat, fix, refactor, chore, docs, test, style, perf. **NEVER add AI signatures** (Co-Authored-By, Generated with, etc.).
+Commit format: `<type>(<scope>): <subject>`，**主体描述使用中文**。Type 前缀可用英文（feat、fix、refactor、chore、docs、test、style、perf）。**NEVER add AI signatures** (Co-Authored-By、Generated with, etc.).
 
 For pull request creation, see the `oss-pr` skill (`.claude/skills/oss-pr/SKILL.md`).
 
